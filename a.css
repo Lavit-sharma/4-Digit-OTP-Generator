@@ -1,0 +1,33 @@
+#man{
+    display: flex;
+    gap:10px;
+}
+#small1,#small2,#small3,#small4{
+    width:80px;
+    height:80px;
+    background-color: rgb(33, 32, 32);
+    color:white;
+    text-align: center;
+    font-size: 25px;
+    border-radius: 50%;
+    border: 2px white solid;
+}
+#gen{
+    width: 200px;
+    height: 50px;
+    color: #0b0600;
+    background-color: rgb(255, 191, 0);
+    border-radius: 20px;
+    font-size: 20px;
+
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+    height: 100vh;
+    background-color: rgb(135, 190, 238);
+    gap:20px;
+    flex-direction: column;
+}
